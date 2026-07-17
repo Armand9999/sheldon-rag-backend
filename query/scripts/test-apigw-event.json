@@ -1,0 +1,11 @@
+{
+  "version": "2.0",
+  "routeKey": "POST /query",
+  "rawPath": "/query",
+  "requestContext": {
+    "http": {
+      "method": "POST"
+    }
+  },
+  "body": "{\"query\":\"What are HTTP API REST endpoints?\"}"
+}

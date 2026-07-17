@@ -1,0 +1,19 @@
+{
+  "version": "2.0",
+  "routeKey": "POST /query",
+  "rawPath": "/query",
+  "requestContext": {
+    "http": {
+      "method": "POST"
+    },
+    "authorizer": {
+      "jwt": {
+        "claims": {
+          "sub": "rate-limit-test-user-001",
+          "username": "rate-limit-test-user-001"
+        }
+      }
+    }
+  },
+  "body": "{\"query\":\"What are HTTP API REST endpoints?\"}"
+}

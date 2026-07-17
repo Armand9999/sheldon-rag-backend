@@ -1,0 +1,7 @@
+{
+  "type": "KNOWLEDGE_BASE",
+  "knowledgeBaseConfiguration": {
+    "knowledgeBaseId": "YOUR_KNOWLEDGE_BASE_ID",
+    "modelArn": "arn:aws:bedrock:us-east-1::foundation-model/amazon.nova-micro-v1:0"
+  }
+}
