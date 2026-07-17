@@ -8,9 +8,6 @@ End-to-end, **document-scoped RAG** platform on AWS. Upload a PDF, async ingesti
 | **Query API** | API Gateway → Lambda retrieves document-scoped chunks + generates with Nova Micro |
 | **Chat UI** | Lives in a separate repo (`sheldon-chat`) — Next.js + Cognito + Amplify |
 
-For LinkedIn/resume/portfolio copy, see [docs/portfolio-copy.md](docs/portfolio-copy.md).  
-Before going public, follow [docs/pre-launch-checklist.md](docs/pre-launch-checklist.md).
-
 ---
 
 ## Architecture
@@ -137,16 +134,6 @@ The UI is in the separate [sheldon-chat](https://github.com/Armand9999/sheldon-c
 - **S3 Vectors metadata** — Index validation ensures Bedrock text/metadata fields are non-filterable (avoids 2048-byte limit failures).
 - **Document-scoped retrieval** — S3 Vectors does not expose source URI as filterable metadata on this setup; the query path over-fetches and filters client-side by URI.
 - **Rate limiting** — DynamoDB conditional writes: default **10 queries / user / document / UTC day**.
-
----
-
-## Docs for hiring materials
-
-| Doc | Purpose |
-|-----|---------|
-| [docs/portfolio-copy.md](docs/portfolio-copy.md) | LinkedIn, resume bullets, portfolio case study |
-| [docs/demo-video-script.md](docs/demo-video-script.md) | Screen recording script + screenshot shot list |
-| [docs/pre-launch-checklist.md](docs/pre-launch-checklist.md) | Demo deploy, Cognito demo user, public GitHub hygiene |
 
 ---
 
